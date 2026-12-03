@@ -88,13 +88,18 @@ To write an assembly language program in 8086 to generate Sawtooth and Square wa
 
 ## Model Graph
 
-<img width="1024" height="765" alt="image" src="https://github.com/user-attachments/assets/4da43197-ee29-4bcb-a4c9-c784204882ce" />
+<img width="687" height="903" alt="image" src="https://github.com/user-attachments/assets/d05939d5-a65e-4515-a097-4ad1779a80d4" />
+
 
 
 ## OUTPUT IMAGE OF DAC(SAWTOOTH WAVE FROM DSO AND SQUARE WAVE FROM DSO)
 
-<img width="810" height="400" alt="image" src="https://github.com/user-attachments/assets/9fd2eb6b-7991-48cd-a71d-67fe401e828b" />
-<img width="792" height="361" alt="image" src="https://github.com/user-attachments/assets/52d70880-9e02-4b5d-aab1-993a071589f3" />
+<img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/c527fcf7-7e5f-4aff-859f-14896eb6bc95" />
+
+
+
+<img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/72415674-04f6-4be2-957d-75bc6084eab1" />
+
 
 
 
